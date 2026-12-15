@@ -30,14 +30,14 @@
     "id": "president-engineering-researcher-of-boedi-oetomo-kir-erobo"
   },
   {
-    "id": "exp-1",
-    "title": "AWS Back-End Academy @ DBS Foundation",
-    "date": "July 2025 - August 2025"
-  },
-  {
     "title": "Volunteer Mentor - STEMinds: Sparking Minds, Empowering AI @ SMP Santa Ursula",
     "date": "December 2026",
     "id": "volunteer-mentor-steminds-sparking-minds-empowering-ai-smp-santa-ursula"
+  },
+  {
+    "id": "exp-1",
+    "title": "AWS Back-End Academy @ DBS Foundation",
+    "date": "July 2025 - August 2025"
   },
   {
     "id": "exp-2",
