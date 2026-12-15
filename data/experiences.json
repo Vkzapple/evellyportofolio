@@ -50,13 +50,13 @@
     "id": "software-engineering-student-smkn-1-jakarta"
   },
   {
-    "title": "President - Student Council (OSIS)",
-    "date": "2022 - 2023",
-    "id": "president-student-council-osis"
-  },
-  {
     "title": "Volunteer Mentor - STEMinds: Sparking Minds, Empowering AI @ SMP Santa Ursula",
     "date": "December 2026",
     "id": "volunteer-mentor-steminds-sparking-minds-empowering-ai-smp-santa-ursula"
+  },
+  {
+    "title": "President - Student Council (OSIS)",
+    "date": "2022 - 2023",
+    "id": "president-student-council-osis"
   }
 ]
