@@ -91,18 +91,18 @@
     "award_date": "2024-08-14"
   },
   {
-    "title": "Best Technical Creative Innovation Senior High School Track @ Binus Robotics Cup 2026",
-    "organization": "Binus",
-    "date": "December 2026",
-    "award_date": "2026-12-16",
-    "id": "best-technical-creative-innovation-senior-high-school-track-binus-robotics-cup-2026"
-  },
-  {
     "id": "award-20",
     "title": "Honorable Mention in English Competition @ National Science & Social Competition",
     "organization": "kemendikbud",
     "date": "2022",
     "award_date": "2022-02-10"
+  },
+  {
+    "title": "Best Technical Creative Innovation Senior High School Track @ Binus Robotics Cup 2026",
+    "organization": "Binus",
+    "date": "December 2026",
+    "award_date": "2026-12-16",
+    "id": "best-technical-creative-innovation-senior-high-school-track-binus-robotics-cup-2026"
   },
   {
     "id": "award-22",
