@@ -1,17 +1,17 @@
 [
   {
-    "title": "Finalist DATATHON 2026 High School Track @ RISTEK FASILKOM UI",
-    "organization": "Fakultas Ilmu Komputer Universitas Indonesia",
-    "date": "August 2026",
-    "award_date": "2026-08-30",
-    "id": "finalist-datathon-2026-ristek-fasilkom-ui"
-  },
-  {
     "title": "Best Technical Creative Innovation Senior High School Track @ Binus Robotics Cup 2026",
     "organization": "Binus",
     "date": "December 2026",
     "award_date": "2026-12-16",
     "id": "best-technical-creative-innovation-senior-high-school-track-binus-robotics-cup-2026"
+  },
+  {
+    "title": "Finalist DATATHON 2026 High School Track @ RISTEK FASILKOM UI",
+    "organization": "Fakultas Ilmu Komputer Universitas Indonesia",
+    "date": "August 2026",
+    "award_date": "2026-08-30",
+    "id": "finalist-datathon-2026-ristek-fasilkom-ui"
   },
   {
     "title": "Europe Women's Programming Contest 2026",
