@@ -42,18 +42,18 @@
     "award_date": "2026-02-15"
   },
   {
-    "id": "award-18",
-    "title": "2nd Place in Scientific Paper - NITRO KIR @ SMAN 2 Jakarta",
-    "organization": "KIR-Nitro",
-    "date": "January 2026",
-    "award_date": "2026-01-24"
-  },
-  {
     "title": "Best Technical Creative Innovation Senior High School Track @ Binus Robotics Cup 2026",
     "organization": "Binus",
     "date": "December 2026",
     "award_date": "2026-12-16",
     "id": "best-technical-creative-innovation-senior-high-school-track-binus-robotics-cup-2026"
+  },
+  {
+    "id": "award-18",
+    "title": "2nd Place in Scientific Paper - NITRO KIR @ SMAN 2 Jakarta",
+    "organization": "KIR-Nitro",
+    "date": "January 2026",
+    "award_date": "2026-01-24"
   },
   {
     "id": "award-14",
