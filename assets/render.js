@@ -279,7 +279,10 @@ export function buildSchema({ url, pageType, pageName, projects = [], awards = [
   }
 
   if (projects.length) {
-    person.subjectOf = projects.map((p) => {
+    const works = url === `${SITE_URL}/partnership`
+      ? [{ title: "MIRA: Memory-Augmented Robotic Manipulation for Adaptive Semiconductor Assembly Under Positional Uncertainty", demo_url: `${url}#mira` }, ...projects.filter(p => ["jala-jaklingko-auto-locate-assistant", "erobo-AI"].includes(p.id))]
+      : projects;
+    person.subjectOf = works.map((p) => {
       const work = {
         "@type": "CreativeWork",
         name: p.title,
@@ -313,7 +316,7 @@ export function buildSchema({ url, pageType, pageName, projects = [], awards = [
     isPartOf: { "@id": websiteId },
     about: { "@id": personId },
     inLanguage: "en",
-    primaryImageOfPage: { "@type": "ImageObject", url: url === `${SITE_URL}/partnership` ? `${SITE_URL}/assets/projects/sigema.png` : `${SITE_URL}/assets/epel.png` },
+    primaryImageOfPage: { "@type": "ImageObject", url: url === `${SITE_URL}/partnership` ? `${SITE_URL}/assets/projects/mira.jpg` : `${SITE_URL}/assets/epel.png` },
   };
 
   if (pageType === "ProfilePage") webpage.mainEntity = { "@id": personId };

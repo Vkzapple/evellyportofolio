@@ -1,17 +1,14 @@
 nav [aria-current] { color: #a3caff }
-.partners { width: min(1080px,89%); margin: auto; color: #b8bcc5; line-height: 1.7 }
+.partners { width: min(1080px,89%); margin: auto; color: #b8bcc5; line-height: 1.5 }
 .partners header, .partners section { padding: clamp(3rem,6vw,5rem) 0; border-bottom: 1px solid #303034 }
-.partners header { display: grid; grid-template-columns: 1.25fr 1fr; align-items: center; gap: 6%; padding-top: 9rem }
-.partners h1,.partners h2,.partners h3,.partners dt { color: white; font-weight: 600; line-height: 1.12; letter-spacing: -.035em }
-.partners h1 { font-size: clamp(2.4rem,5.9vw,4.8rem); letter-spacing: -.055em }
-.partners em { display: block; color: #99c2ff; font-style: normal }
-.partners h2 { font-size: clamp(1.85rem,4vw,2.7rem); margin-bottom: 1.8rem }
-.partners h3,.partners dt { font-size: 1.3rem }
+.partners header { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 4%; padding-top: 9rem }
+.partners h1,.partners h2,.partners h3,.partners dt { color: white }
+.partners header > div, .partners figure { min-width: 0 }
+.partners h1 { overflow-wrap: anywhere }
+.partners video { width: 100%; height: auto; aspect-ratio: 16/9; background: #111; object-fit: contain; border-radius: 1rem }
 .partners p { margin: 1rem 0; max-width: 72ch }
 .partners section>h3 { margin-top: 2rem }
-.partners .label, .partners figcaption { font: .82rem/1.6 monospace; color: #a8bcd6; margin: .8rem 0 }
-.partners .device { position: relative; overflow: hidden; aspect-ratio: 1.18; border-radius: 1.2rem }
-.device img { position: absolute; width: 274%; max-width: none; top: -46%; right: 0 }
+.partners .label, .partners figcaption { font-size: .95rem; color: #d1d5db; margin: .8rem 0 }
 .partners a { color: #a3caff; font-weight: 500 }
 .partners a:hover { text-decoration: underline; text-underline-offset: .25rem }
 .partners .contact { display: inline-block; padding: .85rem 1.25rem; margin-top: .7rem; background: white; color: black; border-radius: 1rem; font-size: .95rem; font-weight: 600 }
@@ -21,9 +18,10 @@ nav [aria-current] { color: #a3caff }
 .partners .track { margin: 2.5rem 0 .45rem; color: #eee }
 .partners dl div { grid-template-columns: 1fr 2fr; border-top: 1px solid #303034; padding: 1.5rem 0 }
 .partners dl { margin-top: 2rem }
-@media(max-width: 760px) {
+@media(max-width: 950px) {
   .partners header,.work,.partners dl div { grid-template-columns: 1fr; gap: 1.8rem }
   .partners header { padding-top: 6rem }
   .partners dl div { gap: .7rem }
-  .partners figure { max-width: 440px }
+  .partners figure { width: 100% }
 }
+@media(max-width: 395px) { .partners h1 { font-size: 2.5rem } }
