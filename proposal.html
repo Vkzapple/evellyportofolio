@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 Robotics Partnership Proposal | Evelly Khanzania Putri</title>
+<link rel="canonical" href="https://evekz.pages.dev/proposal">
+<meta name="description" content="A proposed KIRA Vol. 3 field trial. Review hardware needs, partner deliverables, measurement methods and the proposed 2027 pilot schedule.">
+<meta property="og:title" content="2027 Robotics Partnership Proposal | Evelly Khanzania Putri">
+<meta property="og:url" content="https://evekz.pages.dev/proposal">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Support a field trial of KIRA, a student-built robot for monitoring chili plants. Review the scope, deliverables and proposed schedule.">
+<meta property="og:image" content="https://evekz.pages.dev/assets/epel.png">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json" data-build="schema">
+{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://evekz.pages.dev/#person","name":"Evelly Khanzania Putri","url":"https://evekz.pages.dev/"},{"@type":"WebPage","url":"https://evekz.pages.dev/proposal","inLanguage":"en","name":"2027 Robotics Partnership Proposal","author":{"@id":"https://evekz.pages.dev/#person"},"about":{"@type":"CreativeWork","name":"KIRA Vol. 3","url":"https://github.com/Vkzapple/KIRA"}}]}
+</script>
+<style>
+*{box-sizing:border-box}
+html{color-scheme:dark;scroll-padding-top:32px}
+body{margin:0;background:#090909;color:#c5c7cc;font:1rem/1.65 ui-sans-serif,system-ui,sans-serif}
+a{color:#accfff;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover,a:focus-visible{color:white}
+.frame{width:min(1080px,90%);margin:auto}
+.top,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:1rem}
+.top{justify-content:space-between;padding:23px 0;border-bottom:1px solid #333;font-size:.925rem}
+.top a,nav a,.button{text-decoration:none}
+.brand{font-size:1.15rem;font-weight:700;color:white}
+header{padding:clamp(42px,6vw,76px) 0 44px}
+h1,h2,h3,dt,strong{color:#fafafa;line-height:1.24}
+h1{font-size:clamp(2rem,5.4vw,4.35rem);line-height:1.06;letter-spacing:-.04em;margin:.3em 0 .45em;text-wrap:balance}
+h1 span{color:#bfc3cb}
+h2{font-size:clamp(1.55rem,3vw,2rem);letter-spacing:-.025em;margin:0 0 18px}
+h3,dt{font-size:1.04rem;font-weight:600;margin:0}
+p{margin:0 0 1rem}
+header p{margin:0;color:#a7acb5}
+header .lead{max-width:68ch;color:#e0e1e5;font-size:clamp(1.05rem,1.7vw,1.22rem)}
+.layout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:clamp(2rem,6vw,6rem);border-top:1px solid #404040}
+nav{position:sticky;top:34px;align-self:start;display:grid;gap:12px;margin-top:42px;font-size:.93rem}
+nav a{color:#b3b6be;padding-left:14px;border-left:2px solid #353535}
+nav a[aria-current],nav a:hover{color:white;border-color:#a3caff}
+section{padding:42px 0;border-bottom:1px solid #343434}
+section:last-child{border:0;padding-bottom:15vh}
+section>p:last-child,dd p:last-child{margin-bottom:0}
+dl{margin:22px 0 0}
+dl>div{display:grid;grid-template-columns:29% 1fr;gap:24px;padding:20px 0;border-top:1px solid #292929}
+dd{margin:0}
+dd strong{font-weight:600}
+dl>div:last-child{padding-bottom:0}
+.actions{margin-top:24px;gap:16px 24px}
+.button{background:white;color:#101010;font-weight:600;border-radius:14px;padding:13px 20px;font-size:.95rem}
+.button:hover,.button:focus-visible{background:#dceaff;color:#111}
+aside{margin:24px 0;padding:2px 0 2px 20px;border-left:2px solid #91bae9}
+aside p{margin:6px 0 0}
+@media(max-width:800px){
+.layout{display:block}
+nav{position:static;display:flex;flex-wrap:wrap;gap:10px 18px;margin:0;padding:20px 0;border-bottom:1px solid #333}
+nav a{padding:0;border:0;text-decoration:underline}
+section{padding:32px 0}
+dl>div{grid-template-columns:1fr;gap:8px}
+.top{gap:6px}
+}
+</style>
+</head>
+<body>
+<div class="frame">
+<div class="top"><a class="brand" href="index.html">Evelly</a><a href="partnership.html">Back to partnerships</a></div>
+<header>
+<p>Evelly Khanzania Putri &nbsp; / &nbsp; Jakarta, Indonesia</p>
+<h1>Robotics Partnership<br>Proposal <span>2027</span></h1>
+<p class="lead">I’m seeking a hardware or fabrication partner for KIRA Vol. 3. Together, we can test how reliably a mobile robot collects soil readings between rows of chili plants and sends them back to a grower’s dashboard.</p>
+<div class="actions"><a class="button" href="#support">Review the support request</a><a href="#contact">Discuss a pilot</a></div>
+</header>
+<div class="layout">
+<nav aria-label="Proposal contents">
+<a href="#project">Project background</a>
+<a href="#support">Support requested</a>
+<a href="#plan">Pilot schedule</a>
+<a href="#results">Partner deliverables</a>
+<a href="#terms">Working agreement</a>
+<a href="#contact">Next steps</a>
+</nav>
+<main>
+<section id="project">
+<h2>From competition prototype to field trial</h2>
+<p>I study software engineering at SMKN 1 Jakarta and develop robotics projects independently. KIRA uses an ESP32 camera to capture plant images and a motorized probe to measure soil moisture. Its dashboard brings those observations together.</p>
+<p>Two earlier versions received recognition in 2026. KIRA Vol. 1 took first place in robotics at Gebyar Merdeka Gliter JAK, organized by the Jakarta Education Office. Vol. 2 earned Best Technical in the Creative Innovation high school track at BINUS Robotics Cup.</p>
+<aside><h3>The question for Vol. 3</h3><p>When a reading is missing from the dashboard, did the probe fail to take it, or did the radio fail to deliver it? I’ll log both steps so the team can trace each failure to its source.</p></aside>
+<a href="https://github.com/Vkzapple/KIRA">Review KIRA’s source code and system design</a>
+</section>
+<section id="support">
+<h2>Support requested</h2>
+<p>A partner can support one part of the pilot. My first priority is a chassis and protective housing that keep the probe aligned during repeated stops.</p>
+<dl>
+<div><dt>Mechanical fabrication</dt><dd>Chassis material, a protective enclosure, probe brackets or shop time. I’ll share mounting dimensions before fabrication and document any adjustments after assembly.</dd></div>
+<div><dt>Electronics and radio</dt><dd>A pair of compatible LoRa modules with antennas for the robot and gateway, or motor drivers matched to the drivetrain. I’ll compare the radio link with KIRA’s existing NRF24L01 setup.</dd></div>
+<div><dt>Field access and testing</dt><dd>Access to a small chili plot and a grower who can advise on row spacing and practical sampling points. A controlled test course can support preliminary checks if a field site is unavailable.</dd></div>
+<div><dt>Project funding</dt><dd>Cover an agreed expense such as fabrication, parts or field transport. I’ll provide quantities, supplier quotes and a spending limit for approval before any purchase.</dd></div>
+</dl>
+</section>
+<section id="plan">
+<h2>Three months from partnership approval</h2>
+<p>Preliminary design work on KIRA Vol. 3 is underway. The three-month build and evaluation period starts on the date of written partnership approval.</p>
+<dl>
+<div><dt>Month 1</dt><dd><strong>Complete the design.</strong> Finalize chassis dimensions, protective housing, probe mounts and PCB layout. Agree on the parts list, supplier quotes and test criteria before fabrication.</dd></div>
+<div><dt>Month 2</dt><dd><strong>Fabricate and integrate.</strong> Fabricate the PCB, chassis and housing. Install the motors, sensors and radio, check probe alignment and share a bench demonstration.</dd></div>
+<div><dt>Month 3</dt><dd><strong>Test and report.</strong> Compare sampling reliability and radio delivery across repeated runs. Document failures, make targeted adjustments and deliver a demonstration, findings and spending summary.</dd></div>
+</dl>
+<p>If fabrication lead times or site availability affect the schedule, I’ll flag the issue promptly and agree on any revised delivery date with the partner.</p>
+</section>
+<section id="results">
+<h2>What your team receives</h2>
+<p>We’ll select the deliverables that match your contribution. The pilot can produce evidence for engineering decisions, material for a product demonstration or a lesson for students.</p>
+<dl>
+<div><dt>Engineering report</dt><dd>For a fabrication partner, annotated assembly photos and the share of sampling attempts that returned valid readings. For a radio partner, a table of messages received versus messages sent at each distance, with test conditions and failure notes.</dd></div>
+<div><dt>Product case study</dt><dd>A short demonstration, credited build photos and a plain-language description of how the component was used. We’ll confirm which assets your team may publish on its site or use in presentations.</dd></div>
+<div><dt>STEM workshop</dt><dd>Drawing on my mentoring at STEMinds and Haven GameJam Jakarta, I can develop a lesson where students follow a sensor reading from probe to dashboard. A hosted session requires the organizer’s approval.</dd></div>
+<div><dt>Funding report</dt><dd>A comparison of approved and actual expenses, supporting receipts and a summary of the work completed with your contribution.</dd></div>
+</dl>
+</section>
+<section id="terms">
+<h2>Working agreement</h2>
+<p>Before work starts, we’ll confirm the contribution, named contacts, milestones and deliverables in writing. For loaned equipment, we’ll also record its condition, return date and shipping arrangements.</p>
+<p>Testing will document both successful and unsuccessful runs. We’ll agree on attribution, logo placement, confidential information and publication rights before sharing results. Competition participation and branding depend on event rules and team approval.</p>
+<p>Other projects can follow a separate scope. The <a href="partnership.html#mira">MIRA robotic arm simulation</a>, crop scouting drone and companion robot are outside this pilot’s budget.</p>
+</section>
+<section id="contact">
+<h2>Discuss a pilot</h2>
+<p>Which part of KIRA would you like to support? Share the component, service or test site you have in mind and the outcome your team would find most useful. I’ll prepare a project brief with a parts list, cost estimate and proposed dates for review.</p>
+<p><strong>Evelly Khanzania Putri</strong><br>Independent Student Innovator<br>Jakarta, Indonesia</p>
+<div class="actions"><a class="button" href="mailto:evellykhnz@gmail.com?subject=KIRA%20Vol.%203%20pilot%20partnership">evellykhnz@gmail.com</a><a href="partnership.html">All partnership opportunities</a></div>
+</section>
+</main>
+</div>
+</div>
+<script>
+const links = Array.from(document.querySelectorAll('nav a'));
+function markSection() {
+  const visible = links.filter(link => document.querySelector(link.hash).getBoundingClientRect().top <= 90);
+  const atEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2;
+  const current = atEnd ? links[links.length - 1] : visible[visible.length - 1];
+  for (const link of links) {
+    if (link === current) link.setAttribute('aria-current','location');
+    else link.removeAttribute('aria-current');
+  }
+}
+markSection();
+window.addEventListener('scroll',markSection,{passive:true});
+window.addEventListener('resize',markSection);
+</script>
+</body>
+</html>

@@ -29,3 +29,9 @@ nav [aria-current] { color: #a3caff }
 .record strong { display: block; color: white; font-weight: 600; margin-bottom: .35rem }
 .record p { border-top: 1px solid #303034; padding-top: 1.25rem }
 .partners [id] { scroll-margin-top: 6rem }
+
+.partner-actions { display:flex; flex-wrap:wrap; align-items:center; gap:.75rem; padding-top:.7rem }
+.partner-actions .contact { margin:0 }
+.partners .read-proposal { padding:.85rem 1.25rem; border-radius:1rem; box-shadow:inset 0 0 0 1px #666; color:white; font-size:.95rem; font-weight:600 }
+.partners .read-proposal:hover { background:#222; text-decoration:none }
+@media(max-width:420px) { .partner-actions a { width:100%; text-align:center } }

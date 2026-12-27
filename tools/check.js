@@ -14,7 +14,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://evekz.pages.dev";
 
 const PAGES = [
-  { file: "partnership.html", url: `${SITE}/partnership`, mustContain: ["KIRA Vol. 3", "Crop scouting drone", "autoplay muted loop playsinline", "MIRA", "assets/projects/mira.mp4", "JALA", "eroboAI", "2027", "mailto:evellykhnz@gmail.com"] },
+  { file: "proposal.html", url: SITE + "/proposal", mustContain: ["KIRA Vol. 3", "Support requested", "mailto:evellykhnz@gmail.com"] },
+  { file: "partnership.html", url: `${SITE}/partnership`, mustContain: ["proposal.html", "KIRA Vol. 3", "Crop scouting drone", "autoplay muted loop playsinline", "MIRA", "assets/projects/mira.mp4", "JALA", "eroboAI", "2027", "mailto:evellykhnz@gmail.com"] },
   { file: "index.html", url: `${SITE}/`, mustContain: ["Evelly Khanzania Putri", "Experiences", "Awards"] },
   { file: "about.html", url: `${SITE}/about.html`, mustContain: ["Evelly Khanzania Putri"] },
   { file: "projects.html", url: `${SITE}/projects.html`, mustContain: ["project-card", "FABRIX AI", "SIGEMA"] },
