@@ -72,7 +72,7 @@ async function main() {
       file: "partnership.html",
       url: `${SITE_URL}/partnership`,
       pageType: "WebPage",
-      pageName: "Robotics Sponsorship & STEM Partnerships | Evelly Khanzania Putri",
+      pageName: "KIRA Vol. 3 | Robotics Partnerships 2027 | Evelly Khanzania Putri",
       sections: {},
     },
     {

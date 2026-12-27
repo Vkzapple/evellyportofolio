@@ -3,25 +3,26 @@ nav [aria-current] { color: #a3caff }
 .partners header, .partners section { padding: clamp(3rem,6vw,5rem) 0; border-bottom: 1px solid #303034 }
 .partners header { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 4%; padding-top: 9rem }
 .partners h1,.partners h2,.partners h3,.partners dt { color: white }
-.partners header > div, .partners figure { min-width: 0 }
+.partners header > div, .partners dd { min-width: 0 }
 .partners h1 { overflow-wrap: anywhere }
-.partners video { width: 100%; height: auto; aspect-ratio: 16/9; background: #111; object-fit: contain; border-radius: 1rem }
+.partners video { margin-top: 1.25rem; width: 100%; height: auto; aspect-ratio: 16/9; background: #111; object-fit: contain; border-radius: 1rem }
 .partners p { margin: 1rem 0; max-width: 72ch }
-.partners section>h3 { margin-top: 2rem }
-.partners .label, .partners figcaption { font-size: .95rem; color: #d1d5db; margin: .8rem 0 }
+
+.partners .label { font-size: .95rem; color: #d1d5db; margin: .8rem 0 }
 .partners a { color: #a3caff; font-weight: 500 }
 .partners a:hover { text-decoration: underline; text-underline-offset: .25rem }
 .partners .contact { display: inline-block; padding: .85rem 1.25rem; margin-top: .7rem; background: white; color: black; border-radius: 1rem; font-size: .95rem; font-weight: 600 }
-.work, .partners dl div { display: grid; gap: 2rem; grid-template-columns: repeat(3,1fr) }
-.work article { display: flex; flex-direction: column }
-.work a { margin-top: auto }
-.partners .track { margin: 2.5rem 0 .45rem; color: #eee }
-.partners dl div { grid-template-columns: 1fr 2fr; border-top: 1px solid #303034; padding: 1.5rem 0 }
+.partners dl div { display: grid; gap: 2rem; align-items: start; grid-template-columns: 1fr 2fr; border-top: 1px solid #303034; padding: 1.5rem 0 }
 .partners dl { margin-top: 2rem }
 @media(max-width: 950px) {
-  .partners header,.work,.partners dl div { grid-template-columns: 1fr; gap: 1.8rem }
+  .partners header,.partners dl div { grid-template-columns: 1fr; gap: 1.8rem }
   .partners header { padding-top: 6rem }
   .partners dl div { gap: .7rem }
-  .partners figure { width: 100% }
+
 }
 @media(max-width: 395px) { .partners h1 { font-size: 2.5rem } }
+
+.partners .record { padding: clamp(1.4rem,3vw,2.25rem); border: 1px solid #333; border-radius: 1rem; background: #101010 }
+.record strong { display: block; color: white; font-weight: 600; margin-bottom: .35rem }
+.record p { border-top: 1px solid #303034; padding-top: 1.25rem }
+.partners [id] { scroll-margin-top: 6rem }
