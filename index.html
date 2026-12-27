@@ -614,7 +614,7 @@
     <main>
     <!-- Hero Section -->
     <section
-      class="min-h-screen pt-24 flex flex-col md:flex-row items-center justify-center px-8 md:px-20 bg-black text-white relative"
+      class="min-h-screen flex flex-col-reverse md:flex-row items-center justify-center px-8 md:px-20 bg-black text-white relative"
     >
       <!-- Left Text -->
       <div
@@ -668,29 +668,28 @@
         <h1 class="text-5xl md:text-6xl font-bold">
           Hi, I'm <span class="text-gray-300">Evelly Khanzania Putri</span>.
         </h1>
-        <p class="text-lg text-gray-400">Independent Student Innovator &amp; Robotics Developer</p>
-        <p class="text-gray-300">I study software engineering at SMKN 1 Jakarta, build connected devices and mentor students in STEM.</p>
+        <p class="text-lg text-gray-400">Student | SoftEng @ SMKN 1 Jakarta</p>
+        <p id="typing-text" class="text-xl text-gray-300 min-h-[1.75rem]"></p>
 
         <!-- CTA -->
-        <div class="w-full flex flex-wrap items-center gap-4 z-20">
+        <div class="w-full sm:w-auto z-20">
           <a
-            href="partnership.html"
+            href="#experience-awards"
             class="group inline-flex w-full sm:w-auto items-center justify-center gap-2 px-6 py-3 rounded-2xl bg-white text-black text-sm font-semibold hover:bg-neutral-200 transition-colors duration-300"
           >
-            <span>2027 Partnerships</span>
+            <span>See My Experiences &amp; Awards</span>
             <i
-              class="fas fa-arrow-right text-xs transition-transform duration-300 group-hover:translate-x-1"
+              class="fas fa-arrow-down text-xs transition-transform duration-300 group-hover:translate-y-1"
               aria-hidden="true"
             ></i>
           </a>
-          <a class="text-sm underline" href="#experience-awards">Experience &amp; Awards</a>
         </div>
       </div>
 
       <div
         class="flex-1 flex items-center justify-center mt-10 md:mt-0 relative w-full"
       >
-        <canvas id="matrixCanvas" class="w-full h-48 md:h-[400px]"></canvas>
+        <canvas id="matrixCanvas" class="w-full h-[400px]"></canvas>
       </div>
     </section>
 
