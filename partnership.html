@@ -445,12 +445,12 @@
       <p>I build robots and mentor students in STEM. My main project for 2027 is KIRA Vol. 3, the next version of a robot that checks soil moisture and looks for signs of disease in chili plants.</p>
       <a class="contact" href="mailto:evellykhnz@gmail.com?subject=KIRA%20Vol.%203%20partnership">Partner on KIRA Vol. 3</a>
     </div>
-    <aside class="record" aria-labelledby="record-title">
-      <h2 id="record-title" class="text-2xl font-bold">KIRA competition results</h2>
-      <p><strong>Vol. 1 | 1st Place in Robotics Competition</strong>Gebyar Merdeka Gliter JAK 2026<br>Dinas Pendidikan DKI Jakarta</p>
-      <p><strong>Vol. 2 | Best Technical</strong>Creative Innovation, Senior High School Track<br>BINUS Robotics Cup 2026</p>
-      <a href="https://github.com/Vkzapple/KIRA">Explore KIRA on GitHub</a>
-    </aside>
+    <a class="mira-preview" href="#mira" aria-label="Explore MIRA robotic assembly">
+      <video autoplay muted loop playsinline disablepictureinpicture disableremoteplayback width="1920" height="1080" poster="assets/projects/mira.jpg" aria-label="Blender simulation of the MIRA robotic arm moving a component">
+        <source src="assets/projects/mira.mp4" type="video/mp4">
+      </video>
+      <span>MIRA robotic arm simulation</span>
+    </a>
   </header>
   <section>
     <h2 class="text-2xl font-bold mb-6">Projects planned for 2027</h2>
@@ -460,6 +460,12 @@
         <dd>KIRA already combines an ESP32 camera, a motorized soil probe and a web dashboard. The next step is to test how reliably it can collect readings across rows of plants.
           <p>I'm looking for a custom chassis, protective housing, fabrication materials, motor drivers and LoRa modules. I plan to compare LoRa with the current NRF24L01 radio by measuring how many readings reach the dashboard at different distances.</p>
           <a href="mailto:evellykhnz@gmail.com?subject=KIRA%20Vol.%203%20parts%20and%20test%20plan">Request the parts list and test plan</a>
+          <aside class="record" aria-labelledby="record-title">
+            <h3 id="record-title" class="font-semibold">KIRA competition results</h3>
+            <p><strong>Vol. 1 | 1st Place in Robotics Competition</strong>Gebyar Merdeka Gliter JAK 2026<br>Dinas Pendidikan DKI Jakarta</p>
+            <p><strong>Vol. 2 | Best Technical</strong>Creative Innovation, Senior High School Track<br>BINUS Robotics Cup 2026</p>
+            <a href="https://github.com/Vkzapple/KIRA">Explore KIRA on GitHub</a>
+          </aside>
         </dd>
       </div>
       <div>
@@ -472,10 +478,7 @@
       <div id="mira">
         <dt class="font-semibold">MIRA</dt>
         <dd>Memory-Augmented Robotic Manipulation for Adaptive Semiconductor Assembly Under Positional Uncertainty
-          <video autoplay muted loop playsinline disablepictureinpicture disableremoteplayback width="1920" height="1080" poster="assets/projects/mira.jpg" aria-label="Blender simulation of the MIRA robotic arm moving a component">
-            <source src="assets/projects/mira.mp4" type="video/mp4">
-          </video>
-          <p>With a camera and a fabricated gripper, I plan to move from this Blender simulation to a bench test with mock chips. I'll compare placement errors with and without corrections based on earlier attempts.</p>
+          <p>With a camera and a fabricated gripper, I plan to move from the Blender simulation to a bench test with mock chips. I'll compare placement errors with and without corrections based on earlier attempts.</p>
           <a href="mailto:evellykhnz@gmail.com?subject=MIRA%20bench%20test">Request the MIRA test plan</a>
         </dd>
       </div>

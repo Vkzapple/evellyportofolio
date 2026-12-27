@@ -5,7 +5,7 @@ nav [aria-current] { color: #a3caff }
 .partners h1,.partners h2,.partners h3,.partners dt { color: white }
 .partners header > div, .partners dd { min-width: 0 }
 .partners h1 { overflow-wrap: anywhere }
-.partners video { margin-top: 1.25rem; width: 100%; height: auto; aspect-ratio: 16/9; background: #111; object-fit: contain; border-radius: 1rem }
+.partners video { margin: 0; width: 100%; height: auto; aspect-ratio: 16/9; background: #111; object-fit: contain; border-radius: 1rem }
 .partners p { margin: 1rem 0; max-width: 72ch }
 
 .partners .label { font-size: .95rem; color: #d1d5db; margin: .8rem 0 }
@@ -22,7 +22,10 @@ nav [aria-current] { color: #a3caff }
 }
 @media(max-width: 395px) { .partners h1 { font-size: 2.5rem } }
 
-.partners .record { padding: clamp(1.4rem,3vw,2.25rem); border: 1px solid #333; border-radius: 1rem; background: #101010 }
+.partners .mira-preview { display: block; min-width: 0; color: #d1d5db; font-size: .95rem }
+.mira-preview span { display: block; margin-top: .75rem }
+.mira-preview video { pointer-events: none }
+.partners .record { margin-top: 1.5rem; padding: clamp(1.4rem,3vw,2.25rem); border: 1px solid #333; border-radius: 1rem; background: #101010 }
 .record strong { display: block; color: white; font-weight: 600; margin-bottom: .35rem }
 .record p { border-top: 1px solid #303034; padding-top: 1.25rem }
 .partners [id] { scroll-margin-top: 6rem }
