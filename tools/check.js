@@ -14,6 +14,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://evekz.pages.dev";
 
 const PAGES = [
+  { file: "partnership.html", url: `${SITE}/partnership`, mustContain: ["SIGEMA", "JALA", "eroboAI", "2027", "mailto:evellykhnz@gmail.com"] },
   { file: "index.html", url: `${SITE}/`, mustContain: ["Evelly Khanzania Putri", "Experiences", "Awards"] },
   { file: "about.html", url: `${SITE}/about.html`, mustContain: ["Evelly Khanzania Putri"] },
   { file: "projects.html", url: `${SITE}/projects.html`, mustContain: ["project-card", "FABRIX AI", "SIGEMA"] },

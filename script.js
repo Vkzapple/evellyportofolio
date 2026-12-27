@@ -69,42 +69,6 @@
   });
 })();
 
-// ================= TYPING EFFECT =================
-(function typingEffect() {
-  const typingTarget = document.getElementById("typing-text");
-  if (!typingTarget) return;
-
-  const sentences = [
-    "I'm obsessed with learning and exploring new technologies",
-    "I love bringing ideas to life",
-    "Passionate about AI, Data Science, IoT, and Web Development",
-  ];
-
-  let sentenceIndex = 0;
-  let charIndex = 0;
-  let isDeleting = false;
-
-  function type() {
-    const currentSentence = sentences[sentenceIndex];
-    typingTarget.textContent = isDeleting
-      ? currentSentence.substring(0, charIndex--)
-      : currentSentence.substring(0, charIndex++);
-
-    if (!isDeleting && charIndex === currentSentence.length + 1) {
-      isDeleting = true;
-      setTimeout(type, 1500);
-      return;
-    }
-    if (isDeleting && charIndex === 0) {
-      isDeleting = false;
-      sentenceIndex = (sentenceIndex + 1) % sentences.length;
-    }
-    setTimeout(type, isDeleting ? 50 : 100);
-  }
-
-  type();
-})();
-
 // ================= MOBILE MENU =================
 (function mobileMenu() {
   const menuToggle = document.getElementById("menu-toggle");
@@ -113,7 +77,7 @@
 
   menuToggle.addEventListener("click", () => {
     mobileMenu.classList.toggle("hidden");
-    mobileMenu.classList.toggle("flex");
+    menuToggle.setAttribute("aria-expanded", String(mobileMenu.classList.toggle("flex")));
   });
 })();
 

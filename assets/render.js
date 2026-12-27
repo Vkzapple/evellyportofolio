@@ -16,8 +16,8 @@ export const PERSON = {
   alternateName: ["Evelly", "Evell", "Eve", "Epel", "EvellyKz"],
   email: "evellykhnz@gmail.com",
   description:
-    "Evelly Khanzania Putri is an Indonesian software engineering student at SMKN 1 Jakarta and a fullstack developer working across artificial intelligence, computer vision, IoT, and web engineering. She builds real-time AI pipelines, ESP32-based IoT systems, and full-stack web applications, and has won national robotics and hackathon competitions.",
-  jobTitle: "Fullstack Developer, AI & IoT Engineer",
+    "Evelly Khanzania Putri is an Indonesian software engineering student at SMKN 1 Jakarta working on robotics, AI, IoT and full-stack web development. She builds real-time AI pipelines, ESP32-based IoT systems, and full-stack web applications, and has won national robotics and hackathon competitions.",
+  jobTitle: "Independent Student Innovator & Robotics Developer",
   addressLocality: "Jakarta",
   addressCountry: "ID",
   school: "SMKN 1 Jakarta",
@@ -313,7 +313,7 @@ export function buildSchema({ url, pageType, pageName, projects = [], awards = [
     isPartOf: { "@id": websiteId },
     about: { "@id": personId },
     inLanguage: "en",
-    primaryImageOfPage: { "@type": "ImageObject", url: `${SITE_URL}/assets/epel.png` },
+    primaryImageOfPage: { "@type": "ImageObject", url: url === `${SITE_URL}/partnership` ? `${SITE_URL}/assets/projects/sigema.png` : `${SITE_URL}/assets/epel.png` },
   };
 
   if (pageType === "ProfilePage") webpage.mainEntity = { "@id": personId };

@@ -69,10 +69,17 @@ async function main() {
 
   const pages = [
     {
+      file: "partnership.html",
+      url: `${SITE_URL}/partnership`,
+      pageType: "WebPage",
+      pageName: "Robotics Sponsorship & STEM Partnerships | Evelly Khanzania Putri",
+      sections: {},
+    },
+    {
       file: "index.html",
       url: `${SITE_URL}/`,
       pageType: "ProfilePage",
-      pageName: "Evelly Khanzania Putri — Fullstack Developer, AI & IoT",
+      pageName: "Evelly Khanzania Putri | Robotics, AI & IoT Developer",
       sections: { experience: exps, awards: awds },
     },
     {
